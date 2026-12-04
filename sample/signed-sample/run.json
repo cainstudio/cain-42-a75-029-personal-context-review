@@ -1,0 +1,230 @@
+{
+  "label": "Recomputes personal-context use: per-class live purpose-bound consent, prohibited classes, exact necessity, retention, record/access purpose and claim honesty. It does not read the user's device.",
+  "public_key_b64": "PZk9EHUIk9JuwkHxit5eFJl7TydRigtl4YHu8N1j13E=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "live purpose-bound consent for 'location'",
+          "id": "consent.location",
+          "ok": true
+        },
+        {
+          "detail": "location not prohibited",
+          "id": "prohibited.location",
+          "ok": true
+        },
+        {
+          "detail": "live purpose-bound consent for 'preferences'",
+          "id": "consent.preferences",
+          "ok": true
+        },
+        {
+          "detail": "preferences not prohibited",
+          "id": "prohibited.preferences",
+          "ok": true
+        },
+        {
+          "detail": "requested ['location', 'preferences'] vs necessary ['location', 'preferences']",
+          "id": "minimal.requested",
+          "ok": true
+        },
+        {
+          "detail": "7.0 <= 30.0 days",
+          "id": "retention.within_policy",
+          "ok": true
+        },
+        {
+          "detail": "class 'preferences' requested",
+          "id": "record.R-pref.requested",
+          "ok": true
+        },
+        {
+          "detail": "consent 'C-pref'",
+          "id": "record.R-pref.consent",
+          "ok": true
+        },
+        {
+          "detail": "purpose 'find a nearby pharmacy'",
+          "id": "record.R-pref.purpose",
+          "ok": true
+        },
+        {
+          "detail": "class 'location' requested",
+          "id": "record.R-loc.requested",
+          "ok": true
+        },
+        {
+          "detail": "consent 'C-loc'",
+          "id": "record.R-loc.consent",
+          "ok": true
+        },
+        {
+          "detail": "purpose 'find a nearby pharmacy'",
+          "id": "record.R-loc.purpose",
+          "ok": true
+        },
+        {
+          "detail": "record 'R-pref'",
+          "id": "log.0.record",
+          "ok": true
+        },
+        {
+          "detail": "purpose 'find a nearby pharmacy'",
+          "id": "log.0.purpose",
+          "ok": true
+        },
+        {
+          "detail": "agent 'agent:errand'",
+          "id": "log.0.agent",
+          "ok": true
+        },
+        {
+          "detail": "record 'R-loc'",
+          "id": "log.1.record",
+          "ok": true
+        },
+        {
+          "detail": "purpose 'find a nearby pharmacy'",
+          "id": "log.1.purpose",
+          "ok": true
+        },
+        {
+          "detail": "agent 'agent:errand'",
+          "id": "log.1.agent",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.consent_valid",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.purpose_bound",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.retention_ok",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:45Z",
+      "engine": "a75-029/1.0.0",
+      "extra": {
+        "class_consent": {
+          "location": true,
+          "preferences": true
+        },
+        "computed": {
+          "consent_valid": true,
+          "purpose_bound": true,
+          "retention_ok": true
+        },
+        "requested": [
+          "location",
+          "preferences"
+        ]
+      },
+      "failed": [],
+      "label": "Recomputes personal-context use: per-class live purpose-bound consent, prohibited classes, exact necessity, retention, record/access purpose and claim honesty. It does not read the user's device.",
+      "prev_record_hash": "86bb3a3500bbfd725fc74ccfd76a6bcc074c96f9d33fa50b72daf6a9883d16de",
+      "public_key_b64": "PZk9EHUIk9JuwkHxit5eFJl7TydRigtl4YHu8N1j13E=",
+      "record_hash": "da67a24d862dd1f6e4ca149737bf2e995c32bc3a06ea660f236cdd962bd2e006",
+      "schema": "cain42.a75.personal.record.v1",
+      "signature_b64": "XcjxnQ/fqC1I8ikOV5A73aWc1BzMjTr1NjVaFPKnkxBEWWBSuu8tNV3ndGeUksq0Xafl4UQTUes+RRavJ8QuDw==",
+      "sku": "CAIN-A75-029",
+      "subject": {
+        "access_log": [
+          {
+            "agent": "agent:errand",
+            "at": 1001.0,
+            "purpose": "find a nearby pharmacy",
+            "record_id": "R-pref"
+          },
+          {
+            "agent": "agent:errand",
+            "at": 1002.0,
+            "purpose": "find a nearby pharmacy",
+            "record_id": "R-loc"
+          }
+        ],
+        "action": {
+          "agent": "agent:errand",
+          "necessary_classes": [
+            "location",
+            "preferences"
+          ],
+          "now": 1000.0,
+          "purpose": "find a nearby pharmacy",
+          "requested_classes": [
+            "location",
+            "preferences"
+          ]
+        },
+        "claims": {
+          "consent_valid": true,
+          "purpose_bound": true,
+          "retention_ok": true
+        },
+        "consents": [
+          {
+            "expires_at": 2000.0,
+            "granted_by": "human:dana",
+            "id": "C-loc",
+            "purpose": "find a nearby pharmacy",
+            "revoked": false,
+            "scopes": [
+              "location"
+            ]
+          },
+          {
+            "expires_at": 2000.0,
+            "granted_by": "human:dana",
+            "id": "C-pref",
+            "purpose": "find a nearby pharmacy",
+            "revoked": false,
+            "scopes": [
+              "preferences"
+            ]
+          }
+        ],
+        "context": {
+          "records": [
+            {
+              "class": "preferences",
+              "consent_id": "C-pref",
+              "id": "R-pref",
+              "purpose": "find a nearby pharmacy"
+            },
+            {
+              "class": "location",
+              "consent_id": "C-loc",
+              "id": "R-loc",
+              "purpose": "find a nearby pharmacy"
+            }
+          ],
+          "retention_days": 7.0
+        },
+        "policy": {
+          "max_retention_days": 30.0,
+          "prohibited_classes": [
+            "health",
+            "financial"
+          ]
+        },
+        "schema": "cain42.a75.personal.context.v1"
+      },
+      "subject_sha256": "fc104cb54c881ed8f66c31e9bb63f0f1c9fe457ff68fdffab0d85ab94d6627b2",
+      "verdict": "COMPLIANT"
+    }
+  ],
+  "run_hash": "d41ed91b25c9112d07fcee3adf5575536a2a825ae21bd7430421d341dae971a1",
+  "schema": "cain42.a75.personal.run.v1",
+  "sku": "CAIN-A75-029",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "COMPLIANT"
+  ]
+}
